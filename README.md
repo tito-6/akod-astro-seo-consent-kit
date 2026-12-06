@@ -1,0 +1,1 @@
+# akod-astro-seo-consent-kit
