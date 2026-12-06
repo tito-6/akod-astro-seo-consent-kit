@@ -1,0 +1,10 @@
+{
+  "name": "akod-astro-seo-consent-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON-LD @graph entity builder and Google Consent Mode v2 + Microsoft Clarity Consent API v2 helpers for Astro.",
+  "type": "module",
+  "homepage": "https://akod.tech/en/tools/seo-geo-readiness-scorecard",
+  "keywords": ["astro", "seo", "geo", "json-ld", "schema", "consent-mode-v2", "microsoft-clarity"],
+  "author": "AKOD <info@akod.tech> (https://akod.tech)",
+  "license": "MIT"
+}
